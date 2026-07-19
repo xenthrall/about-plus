@@ -1,0 +1,72 @@
+{
+  "name": "tequia/about-plus",
+  "description": "A richer, prettier replacement for `php artisan about` — a full project dashboard in your terminal.",
+  "keywords": [
+    "laravel",
+    "artisan",
+    "console",
+    "about",
+    "dashboard",
+    "devtools"
+  ],
+  "homepage": "https://github.com/xenthrall/about-plus",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Jhon Jairo Tequia Rojas",
+      "homepage": "https://github.com/xenthrall",
+      "role": "Developer"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/xenthrall/about-plus/issues",
+    "source": "https://github.com/xenthrall/about-plus"
+  },
+  "require": {
+    "php": "^8.3",
+    "illuminate/console": "^12.0|^13.0",
+    "illuminate/contracts": "^12.0|^13.0",
+    "illuminate/routing": "^12.0|^13.0",
+    "illuminate/support": "^12.0|^13.0",
+    "spatie/laravel-package-tools": "^1.16",
+    "symfony/console": "^7.2|^8.0",
+    "symfony/process": "^7.2|^8.0"
+  },
+  "require-dev": {
+    "laravel/pint": "^1.18",
+    "orchestra/testbench": "^10.0|^11.0",
+    "pestphp/pest": "^3.7",
+    "pestphp/pest-plugin-laravel": "^3.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "Tequia\\AboutPlus\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tequia\\AboutPlus\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "vendor/bin/pest",
+    "test-coverage": "vendor/bin/pest --coverage",
+    "format": "vendor/bin/pint"
+  },
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": {
+      "pestphp/pest-plugin": true,
+      "php-http/discovery": true
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Tequia\\AboutPlus\\AboutPlusServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}

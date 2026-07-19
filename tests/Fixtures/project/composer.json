@@ -1,0 +1,10 @@
+{
+    "name": "fixture/project",
+    "description": "A stand-in Laravel application used to exercise class discovery.",
+    "autoload": {
+        "psr-4": {
+            "Fixture\\Project\\": "app/",
+            "Fixture\\Missing\\": "does-not-exist/"
+        }
+    }
+}
